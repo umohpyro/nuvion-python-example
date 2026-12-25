@@ -1,0 +1,2 @@
+umohpyro-nuvion==0.4.0
+cryptography==51.0.1
